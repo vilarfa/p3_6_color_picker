@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #D3C1CD;
+  font-family: MinionPro_regular;
+}
+
+/*FUENTE*/
+@font-face {
+  font-family: MinionPro_regular;
+  src: url(../fonts/fonts/MinionPro-Regular.otf);
+}
+
+/*CONTENEDOR PRINCIPAL*/
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/*PANEL DE CONTROL*/
+#ui {
+  background-color: #31453A;
+  width: 20vw;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  font-size: 2em;
+  color: #F3EAE3;
+}
+
+label {
+  font-size: 1.2em;
+  color: #F3EAE3;
+}
+
+.components {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#canvasWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80vw;
+  height: 100vh;
+  background-color: #F3EAE3;
+}
